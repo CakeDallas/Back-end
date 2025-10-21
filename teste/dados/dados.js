@@ -6,8 +6,8 @@ const Nomes = [
     },
 
     {
-        id: '2',
-        nomes: 'Leticia'
+        id: 2,
+        nomes: 'eu'
     },
 
     {
